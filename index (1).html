@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cuisine Culture | Fresh & Delicious Food</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #fff8f0, #ffe7d9);
+      color: #333;
+      overflow-x: hidden;
+    }
+    header {
+      background: #ff7043;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      animation: fadeDown 1s ease;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 2px;
+    }
+    header p {
+      margin: 0.5rem 0 0;
+      font-size: 1.1rem;
+    }
+    section {
+      padding: 3rem 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      color: #ff7043;
+      position: relative;
+      animation: fadeIn 1s ease;
+    }
+    h2::after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: #ff7043;
+      margin: 0.5rem auto 0;
+      border-radius: 5px;
+    }
+    ul.menu-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      animation: fadeUp 1.5s ease;
+    }
+    ul.menu-list li {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    ul.menu-list li:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+    }
+    .info p {
+      text-align: center;
+      margin: 0.5rem 0;
+      font-size: 1.05rem;
+      animation: fadeIn 2s ease;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+      animation: fadeUp 1.5s ease;
+    }
+    footer a {
+      color: #ffccbc;
+      text-decoration: none;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 768px) {
+      ul.menu-list {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cuisine Culture</h1>
+    <p>Fresh & Delicious Food Delivered to You</p>
+  </header>
+
+  <section>
+    <h2>Frozen Items Menu</h2>
+    <ul class="menu-list">
+      <li><span>Chicken Seekh Kabab</span> <strong>Rs. 1200/=</strong></li>
+      <li><span>Chicken Chapli Kabab</span> <strong>Rs. 1200/=</strong></li>
+      <li><span>Chicken Shami Kabab</span> <strong>Rs. 1000/=</strong></li>
+      <li><span>Beef Shami Kabab</span> <strong>Rs. 1000/=</strong></li>
+      <li><span>Chicken Koftay</span> <strong>Rs. 1000/=</strong></li>
+      <li><span>Chicken Sticks</span> <strong>Rs. 700/=</strong></li>
+      <li><span>Chicken Hot Shots</span> <strong>Rs. 700/=</strong></li>
+      <li><span>Potato Chicken Cutlets</span> <strong>Rs. 600/=</strong></li>
+      <li><span>Chicken Wonton</span> <strong>Rs. 500/=</strong></li>
+      <li><span>Potato Cheese Balls</span> <strong>Rs. 600/=</strong></li>
+      <li><span>Pizza Samosa (One Bite)</span> <strong>Rs. 500/=</strong></li>
+      <li><span>Spring Roll (One Bite)</span> <strong>Rs. 400/=</strong></li>
+      <li><span>Chicken Samosa</span> <strong>Rs. 600/=</strong></li>
+      <li><span>Beef Samosa</span> <strong>Rs. 700/=</strong></li>
+      <li><span>Bread Roll</span> <strong>Rs. 700/=</strong></li>
+      <li><span>Momo's</span> <strong>Rs. 700/=</strong></li>
+      <li><span>Potato Samosa</span> <strong>Rs. 400/=</strong></li>
+      <li><span>Macaroni Samosa (One Bite)</span> <strong>Rs. 300/=</strong></li>
+      <li><span>Chinese Samosa (One Bite)</span> <strong>Rs. 300/=</strong></li>
+      <li><span>Chicken Donuts</span> <strong>Rs. 700/=</strong></li>
+      <li><span>Peri Bites</span> <strong>Rs. 1000/=</strong></li>
+      <li><span>Burger Patty</span> <strong>Rs. 1200/=</strong></li>
+    </ul>
+  </section>
+
+  <section class="info">
+    <h2>Why Choose Us?</h2>
+    <p>✨ Monthly Lunch Packages Available – Freshly cooked meals delivered daily to your doorstep.</p>
+    <p>🥘 Special Occasion Orders – Birthday parties, family gatherings, office lunches, or any celebration.</p>
+    <p>🍛 Cuisines We Offer – Authentic Desi cuisine and flavorful Chinese cuisine.</p>
+    <p>📦 Customizable menu available on request.</p>
+  </section>
+
+  <footer>
+    <p>📞 WhatsApp: 03330613551</p>
+    <p>📧 Business Email: <a href="mailto:abrishfarhan227@gmail.com">abrishfarhan227@gmail.com</a></p>
+    <p>&copy; 2025 Cuisine Culture | Fresh & Delicious Food</p>
+  </footer>
+</body>
+</html>
